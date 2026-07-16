@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* 暗色模式变体 */
+@variant dark (&:where(.dark, .dark *));
+
+/* Tailwind Typography 插件 — 用于文章内容渲染 */
+@plugin "@tailwindcss/typography";
+
+/* ========== 基础样式 ========== */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC",
+      "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+
+  /* 代码块基础样式 */
+  pre {
+    overflow-x: auto;
+    border-radius: 0.5rem;
+  }
+
+  code {
+    font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", "SF Mono",
+      "Menlo", monospace;
+  }
+}
+
+/* ========== 文章内容样式 ========== */
+@layer components {
+  /* 文章内容中的图片自适应 */
+  .article-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+  }
+
+  /* Markdown 编辑器 */
+  .markdown-editor {
+    font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", "SF Mono",
+      "Menlo", monospace;
+  }
+}
+
+/* ========== 自定义动画 ========== */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slide-down {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+.animate-slide-down {
+  animation: slide-down 0.2s ease-out;
+}

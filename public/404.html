@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>页面重定向中...</title>
+  <script>
+    // 保存当前路径并重定向到首页
+    // SPA 启动时会读取此路径并导航到正确的路由
+    sessionStorage.setItem('redirectPath', location.pathname + location.search + location.hash);
+    location.replace('/');
+  </script>
+</head>
+<body></body>
+</html>
