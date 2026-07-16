@@ -30,7 +30,7 @@ export default function Loading({ text = '加载中...', size = 'md', fullPage =
           d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"
         />
       </svg>
-      {text && <p className="text-sm text-gray-500 dark:text-gray-400">{text}</p>}
+      {text && <p className="text-sm text-gray-600 dark:text-gray-300">{text}</p>}
     </div>
   );
 

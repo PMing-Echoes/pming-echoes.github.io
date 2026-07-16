@@ -5,7 +5,7 @@ import Button from '../ui/Button';
 import OAuthButtons from './OAuthButtons';
 
 export default function RegisterForm() {
-  const { register, loginWithGoogle } = useAuth();
+  const { register, loginWithGoogle, loginWithGithub } = useAuth();
   const [displayName, setDisplayName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -69,7 +69,7 @@ export default function RegisterForm() {
           placeholder="你的昵称"
           autoComplete="name"
           className="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5
-                     text-sm placeholder:text-gray-400 focus:border-indigo-500
+                     text-sm placeholder:text-gray-500 focus:border-indigo-500
                      focus:outline-none focus:ring-2 focus:ring-indigo-500/20
                      dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100
                      dark:placeholder:text-gray-500"
@@ -89,7 +89,7 @@ export default function RegisterForm() {
           placeholder="you@example.com"
           autoComplete="email"
           className="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5
-                     text-sm placeholder:text-gray-400 focus:border-indigo-500
+                     text-sm placeholder:text-gray-500 focus:border-indigo-500
                      focus:outline-none focus:ring-2 focus:ring-indigo-500/20
                      dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100
                      dark:placeholder:text-gray-500"
@@ -109,7 +109,7 @@ export default function RegisterForm() {
           placeholder="至少 6 位"
           autoComplete="new-password"
           className="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5
-                     text-sm placeholder:text-gray-400 focus:border-indigo-500
+                     text-sm placeholder:text-gray-500 focus:border-indigo-500
                      focus:outline-none focus:ring-2 focus:ring-indigo-500/20
                      dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100
                      dark:placeholder:text-gray-500"
@@ -129,7 +129,7 @@ export default function RegisterForm() {
           placeholder="再次输入密码"
           autoComplete="new-password"
           className="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5
-                     text-sm placeholder:text-gray-400 focus:border-indigo-500
+                     text-sm placeholder:text-gray-500 focus:border-indigo-500
                      focus:outline-none focus:ring-2 focus:ring-indigo-500/20
                      dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100
                      dark:placeholder:text-gray-500"
@@ -147,10 +147,10 @@ export default function RegisterForm() {
       </Button>
 
       {/* Google 注册 */}
-      <OAuthButtons onGoogleLogin={loginWithGoogle} mode="register" />
+      <OAuthButtons onGoogleLogin={loginWithGoogle} onGithubLogin={loginWithGithub} mode="register" />
 
       {/* 登录链接 */}
-      <p className="text-center text-sm text-gray-500 dark:text-gray-400">
+      <p className="text-center text-sm text-gray-600 dark:text-gray-300">
         已有账号？{' '}
         <Link to="/login" className="text-indigo-600 hover:text-indigo-500 dark:text-indigo-400">
           立即登录

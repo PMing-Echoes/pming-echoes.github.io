@@ -39,7 +39,7 @@ export default function CommentSection({ articleId }: CommentSectionProps) {
   };
 
   return (
-    <div className="mt-10 border-t border-gray-200 pt-8 dark:border-gray-800">
+    <div className="mt-10 border-t border-gray-300 pt-8 dark:border-gray-800">
       <h3 className="mb-6 text-lg font-semibold text-gray-900 dark:text-white">
         评论 ({comments.length})
       </h3>
@@ -54,7 +54,7 @@ export default function CommentSection({ articleId }: CommentSectionProps) {
         ) : error ? (
           <ErrorMessage message={error} onRetry={refresh} />
         ) : comments.length === 0 ? (
-          <p className="py-8 text-center text-sm text-gray-500 dark:text-gray-400">
+          <p className="py-8 text-center text-sm text-gray-600 dark:text-gray-300">
             暂无评论，来做第一个评论的人吧！
           </p>
         ) : (

@@ -30,7 +30,7 @@ export default function Header() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 border-b border-gray-200 bg-white/80
+    <header className="sticky top-0 z-50 border-b border-gray-300 bg-white/80
                         backdrop-blur-md dark:border-gray-800 dark:bg-gray-950/80">
       <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-4 sm:px-6">
         {/* Logo */}
@@ -87,7 +87,7 @@ export default function Header() {
                     <p className="text-sm font-medium text-gray-900 dark:text-gray-100">
                       {user?.displayName}
                     </p>
-                    <p className="text-xs text-gray-500 dark:text-gray-400 truncate">
+                    <p className="text-xs text-gray-600 dark:text-gray-300 truncate">
                       {user?.email}
                     </p>
                   </div>
@@ -150,7 +150,7 @@ export default function Header() {
 
       {/* 移动端菜单 */}
       {menuOpen && (
-        <div className="border-t border-gray-200 bg-white px-4 py-3 sm:hidden
+        <div className="border-t border-gray-300 bg-white px-4 py-3 sm:hidden
                         dark:border-gray-800 dark:bg-gray-950 animate-slide-down">
           <nav className="flex flex-col gap-2">
             {navLinks.map(link => (

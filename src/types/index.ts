@@ -12,6 +12,7 @@ export interface User {
   photoURL: string | null;
   role: UserRole;
   bio: string;
+  providers: string[];               // 已绑定的身份提供者，如 ['password', 'google.com', 'github.com']
   createdAt: Date;
   updatedAt: Date;
 }

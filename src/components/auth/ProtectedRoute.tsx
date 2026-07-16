@@ -30,7 +30,7 @@ export default function ProtectedRoute({ roles, children }: ProtectedRouteProps)
         <h1 className="mt-4 text-xl font-bold text-gray-900 dark:text-white">
           403 - 权限不足
         </h1>
-        <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">
+        <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">
           您没有访问此页面的权限。需要角色：{roles.join(' 或 ')}
         </p>
       </div>

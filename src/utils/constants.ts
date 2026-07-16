@@ -22,6 +22,19 @@ export const ROLE_COLORS: Record<string, string> = {
 // ========== 分页默认值 ==========
 export const DEFAULT_PAGE_SIZE = 10;
 
+// ========== 身份提供者映射 ==========
+export const PROVIDER_LABELS: Record<string, string> = {
+  password: '邮箱密码',
+  'google.com': 'Google',
+  'github.com': 'GitHub',
+};
+
+export const PROVIDER_ICONS: Record<string, string> = {
+  password: '📧',
+  'google.com': '🔵',
+  'github.com': '🐙',
+};
+
 // ========== 站点信息 ==========
 export const SITE_NAME = 'PMing 的博客';
 export const SITE_DESCRIPTION = '技术、生活与随笔';

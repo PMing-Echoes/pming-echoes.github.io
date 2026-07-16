@@ -32,7 +32,7 @@ export default function ShareButtons({ title, slug }: ShareButtonsProps) {
 
   return (
     <div className="flex items-center gap-2">
-      <span className="text-sm text-gray-500 dark:text-gray-400">分享：</span>
+      <span className="text-sm text-gray-600 dark:text-gray-300">分享：</span>
 
       {/* 复制链接 */}
       <button

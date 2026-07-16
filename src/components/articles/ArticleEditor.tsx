@@ -82,7 +82,7 @@ export default function ArticleEditor({
           onChange={e => setTitle(e.target.value)}
           placeholder="文章标题..."
           className="w-full rounded-lg border-0 bg-transparent px-0 text-3xl font-bold
-                     text-gray-900 placeholder:text-gray-300 focus:outline-none
+                     text-gray-900 placeholder:text-gray-500 focus:outline-none
                      dark:text-white dark:placeholder:text-gray-700"
         />
       </div>
@@ -90,7 +90,7 @@ export default function ArticleEditor({
       {/* 分类选择 */}
       {categories.length > 0 && (
         <div>
-          <label className="mb-2 block text-sm font-medium text-gray-500 dark:text-gray-400">
+          <label className="mb-2 block text-sm font-medium text-gray-600 dark:text-gray-300">
             分类
           </label>
           <div className="flex flex-wrap gap-2">
@@ -102,7 +102,7 @@ export default function ArticleEditor({
                 className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors
                   ${selectedCategories.includes(cat.slug)
                     ? 'border-indigo-300 bg-indigo-50 text-indigo-700 dark:border-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300'
-                    : 'border-gray-200 bg-white text-gray-600 hover:bg-gray-50 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:hover:bg-gray-700'
+                    : 'border-gray-300 bg-white text-gray-600 hover:bg-gray-50 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400 dark:hover:bg-gray-700'
                   }`}
               >
                 {cat.name}
@@ -114,7 +114,7 @@ export default function ArticleEditor({
 
       {/* 标签输入 */}
       <div>
-        <label className="mb-2 block text-sm font-medium text-gray-500 dark:text-gray-400">
+        <label className="mb-2 block text-sm font-medium text-gray-600 dark:text-gray-300">
           标签（逗号分隔）
         </label>
         <input
@@ -123,7 +123,7 @@ export default function ArticleEditor({
           onChange={e => setTagsInput(e.target.value)}
           placeholder="例如：React, TypeScript, 教程"
           className="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5
-                     text-sm placeholder:text-gray-400 focus:border-indigo-500
+                     text-sm placeholder:text-gray-500 focus:border-indigo-500
                      focus:outline-none focus:ring-2 focus:ring-indigo-500/20
                      dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100
                      dark:placeholder:text-gray-500"
@@ -132,7 +132,7 @@ export default function ArticleEditor({
 
       {/* 封面图片 URL */}
       <div>
-        <label className="mb-2 block text-sm font-medium text-gray-500 dark:text-gray-400">
+        <label className="mb-2 block text-sm font-medium text-gray-600 dark:text-gray-300">
           封面图片 URL（可选）
         </label>
         <input
@@ -141,7 +141,7 @@ export default function ArticleEditor({
           onChange={e => setCoverImage(e.target.value)}
           placeholder="https://example.com/image.jpg"
           className="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5
-                     text-sm placeholder:text-gray-400 focus:border-indigo-500
+                     text-sm placeholder:text-gray-500 focus:border-indigo-500
                      focus:outline-none focus:ring-2 focus:ring-indigo-500/20
                      dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100
                      dark:placeholder:text-gray-500"
@@ -150,14 +150,14 @@ export default function ArticleEditor({
 
       {/* 编辑器标签 */}
       <div>
-        <div className="mb-2 flex items-center border-b border-gray-200 dark:border-gray-800">
+        <div className="mb-2 flex items-center border-b border-gray-300 dark:border-gray-700">
           <button
             type="button"
             onClick={() => setPreviewTab(false)}
             className={`px-4 py-2 text-sm font-medium border-b-2 transition-colors
               ${!previewTab
                 ? 'border-indigo-600 text-indigo-600 dark:border-indigo-400 dark:text-indigo-400'
-                : 'border-transparent text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200'
+                : 'border-transparent text-gray-600 hover:text-gray-800 dark:text-gray-300 dark:hover:text-gray-100'
               }`}
           >
             编辑
@@ -168,7 +168,7 @@ export default function ArticleEditor({
             className={`px-4 py-2 text-sm font-medium border-b-2 transition-colors
               ${previewTab
                 ? 'border-indigo-600 text-indigo-600 dark:border-indigo-400 dark:text-indigo-400'
-                : 'border-transparent text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200'
+                : 'border-transparent text-gray-600 hover:text-gray-800 dark:text-gray-300 dark:hover:text-gray-100'
               }`}
           >
             预览
@@ -176,12 +176,12 @@ export default function ArticleEditor({
         </div>
 
         {previewTab ? (
-          <div className="min-h-[300px] rounded-lg border border-gray-200 bg-white p-6
+          <div className="min-h-[300px] rounded-lg border border-gray-300 bg-white p-6
                           dark:border-gray-800 dark:bg-gray-900">
             {content.trim() ? (
               <MarkdownPreview content={content} />
             ) : (
-              <p className="text-gray-400 dark:text-gray-500">暂无内容</p>
+              <p className="text-gray-600 dark:text-gray-400">暂无内容</p>
             )}
           </div>
         ) : (
@@ -192,7 +192,7 @@ export default function ArticleEditor({
             rows={16}
             className="markdown-editor w-full resize-y rounded-lg border border-gray-300
                        bg-white px-4 py-3 text-sm leading-relaxed
-                       placeholder:text-gray-300 focus:border-indigo-500
+                       placeholder:text-gray-500 focus:border-indigo-500
                        focus:outline-none focus:ring-2 focus:ring-indigo-500/20
                        dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100
                        dark:placeholder:text-gray-600"
@@ -225,7 +225,7 @@ export default function ArticleEditor({
             className={`rounded-md px-3 py-1.5 text-xs font-medium transition-colors
               ${status === 'draft'
                 ? 'bg-gray-200 text-gray-900 dark:bg-gray-700 dark:text-gray-100'
-                : 'text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200'
+                : 'text-gray-600 hover:text-gray-800 dark:text-gray-300 dark:hover:text-gray-100'
               }`}
           >
             草稿
@@ -236,7 +236,7 @@ export default function ArticleEditor({
             className={`rounded-md px-3 py-1.5 text-xs font-medium transition-colors
               ${status === 'published'
                 ? 'bg-indigo-100 text-indigo-700 dark:bg-indigo-900/50 dark:text-indigo-300'
-                : 'text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200'
+                : 'text-gray-600 hover:text-gray-800 dark:text-gray-300 dark:hover:text-gray-100'
               }`}
           >
             发布

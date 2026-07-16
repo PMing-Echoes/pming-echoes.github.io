@@ -32,7 +32,7 @@ export default function CommentItem({ comment, onDelete }: CommentItemProps) {
           <span className="text-sm font-medium text-gray-900 dark:text-gray-100">
             {comment.authorName}
           </span>
-          <span className="text-xs text-gray-400 dark:text-gray-500">
+          <span className="text-xs text-gray-600 dark:text-gray-400">
             {formatRelativeTime(comment.createdAt.toString())}
           </span>
         </div>
@@ -46,7 +46,7 @@ export default function CommentItem({ comment, onDelete }: CommentItemProps) {
         {(isOwner || isAdmin) && (
           <button
             onClick={() => onDelete(comment.id)}
-            className="mt-1 text-xs text-gray-400 hover:text-red-500 dark:hover:text-red-400 transition-colors"
+            className="mt-1 text-xs text-gray-500 hover:text-red-500 dark:text-gray-500 dark:hover:text-red-400 transition-colors"
           >
             删除
           </button>

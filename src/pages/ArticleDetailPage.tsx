@@ -89,7 +89,7 @@ export default function ArticleDetailPage() {
             {article.title}
           </h1>
 
-          <div className="mt-4 flex items-center gap-3 text-sm text-gray-500 dark:text-gray-400">
+          <div className="mt-4 flex items-center gap-3 text-sm text-gray-600 dark:text-gray-300">
             {article.authorPhotoURL ? (
               <img src={article.authorPhotoURL} alt={article.authorName}
                    className="h-8 w-8 rounded-full object-cover" />
@@ -126,7 +126,7 @@ export default function ArticleDetailPage() {
 
         {/* 标签 */}
         {article.tags.length > 0 && (
-          <div className="mt-8 flex flex-wrap gap-2 border-t border-gray-200 pt-6
+          <div className="mt-8 flex flex-wrap gap-2 border-t border-gray-300 pt-6
                           dark:border-gray-800">
             {article.tags.map(tag => (
               <span key={tag}

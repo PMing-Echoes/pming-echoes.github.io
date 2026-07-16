@@ -22,7 +22,7 @@ export default function RegisterPage() {
           </p>
         </div>
 
-        <div className="mt-8 rounded-xl border border-gray-200 bg-white p-6
+        <div className="mt-8 rounded-xl border border-gray-300 bg-white p-6 shadow-sm
                         dark:border-gray-800 dark:bg-gray-900">
           <RegisterForm />
         </div>
